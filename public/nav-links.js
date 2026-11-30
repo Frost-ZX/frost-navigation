@@ -1221,10 +1221,88 @@ window['NAV_LINK_LIST'] = [
         title: 'AI',
         children: [
           {
+            title: 'ChatGPT',
+            date: '2026-11-30',
+            desc: 'OpenAI 的对话式 AI 助手',
+            url: 'https://chatgpt.com/',
+          },
+          {
+            title: 'Claude',
+            date: '2026-11-30',
+            desc: 'Anthropic 的对话式 AI 助手',
+            url: 'https://claude.ai/',
+          },
+          {
+            title: 'Copilot',
+            date: '2026-11-30',
+            desc: '微软的 AI 助手',
+            url: 'https://copilot.microsoft.com/',
+          },
+          {
+            title: 'DeepSeek',
+            date: '2026-11-30',
+            desc: '深度求索的对话与推理模型',
+            url: 'https://chat.deepseek.com/',
+          },
+          {
+            title: 'Gemini',
+            date: '2026-11-30',
+            desc: 'Google 的多模态 AI 助手',
+            url: 'https://gemini.google.com/',
+          },
+          {
+            title: 'Grok',
+            date: '2026-11-30',
+            desc: 'xAI 的对话式 AI 助手',
+            url: 'https://grok.com/',
+          },
+          {
+            title: 'Kimi',
+            date: '2026-11-30',
+            desc: '月之暗面的 AI 助手，擅长长文本阅读',
+            url: 'https://www.kimi.com/',
+          },
+          {
             title: 'Whizi',
             date: '2026-11-30',
             desc: '一个订阅使用 GPT、Claude、Gemini、Grok、DeepSeek 等 280+ 个 AI 模型，对话中可随时切换模型。',
             url: 'https://whizi.io/',
+          },
+          {
+            title: '豆包',
+            date: '2026-11-30',
+            desc: '字节跳动的 AI 助手',
+            url: 'https://www.doubao.com/',
+          },
+          {
+            title: '腾讯元宝',
+            date: '2026-11-30',
+            desc: '腾讯的 AI 助手，支持混元与 DeepSeek 模型',
+            url: 'https://yuanbao.tencent.com/',
+          },
+          {
+            title: '通义千问',
+            date: '2026-11-30',
+            desc: '阿里巴巴的通义大模型助手',
+            url: 'https://www.tongyi.com/',
+          },
+          {
+            title: '文心一言',
+            date: '2026-11-30',
+            desc: '百度的文心大模型助手',
+            url: 'https://yiyan.baidu.com/',
+          },
+          {
+            title: '讯飞星火',
+            date: '2026-11-30',
+            desc: '科大讯飞的认知大模型助手',
+            url: 'https://xinghuo.xfyun.cn/',
+          },
+          {
+            title: '智谱清言',
+            date: '2026-11-30',
+            desc: '智谱 GLM 大模型助手',
+            url: 'https://chatglm.cn/',
           }
         ]
       },
