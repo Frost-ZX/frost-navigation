@@ -1,4 +1,4 @@
-window['NAV_LINK_DATE'] = '2025-02-03';
+window['NAV_LINK_DATE'] = '2026-11-30';
 
 window['NAV_LINK_LIST'] = [
   {
@@ -68,6 +68,12 @@ window['NAV_LINK_LIST'] = [
             title: '中国哲学书电子化计划',
             date: '2021-02-08',
             url: 'https://ctext.org/zhs',
+          },
+          {
+            title: '资料星球',
+            date: '2026-11-30',
+            desc: '中文学习与创作资料目录。可以按主题和关键词查找，打开条目查看说明，部分资料提供目录预览。',
+            url: 'https://resources.packscena.com/',
           },
         ],
       },
@@ -458,6 +464,12 @@ window['NAV_LINK_LIST'] = [
       {
         title: '开发',
         children: [
+          {
+            title: 'agent-qa',
+            date: '2026-11-30',
+            desc: '自然语言 Web、Android 与 iOS 测试工具，结合运行证据、memidex 持久记忆与经验证的自我改进。',
+            url: 'https://vostride.com',
+          },
           {
             title: '前端',
             children: [
@@ -1205,6 +1217,17 @@ window['NAV_LINK_LIST'] = [
     title: '工具',
     icon: 'mdi mdi-hammer-wrench',
     children: [
+      {
+        title: 'AI',
+        children: [
+          {
+            title: 'Whizi',
+            date: '2026-11-30',
+            desc: '一个订阅使用 GPT、Claude、Gemini、Grok、DeepSeek 等 280+ 个 AI 模型，对话中可随时切换模型。',
+            url: 'https://whizi.io/',
+          }
+        ]
+      },
       {
         title: '编辑',
         children: [
