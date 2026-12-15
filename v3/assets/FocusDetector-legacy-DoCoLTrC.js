@@ -1,0 +1,1 @@
+System.register(["./index-legacy-B3s3_Kxb.js"],(function(n,t){"use strict";var e,o;return{setters:[n=>{e=n.h,o=n.j}],execute:function(){n("F",e({props:{onFocus:Function,onBlur:Function},setup:n=>()=>o("div",{style:"width: 0; height: 0",tabindex:0,onFocus:n.onFocus,onBlur:n.onBlur})}))}}}));

@@ -1,0 +1,1 @@
+import{h as n,j as t}from"./index-BTsi-J8o.js";const u=n({props:{onFocus:Function,onBlur:Function},setup(o){return()=>t("div",{style:"width: 0; height: 0",tabindex:0,onFocus:o.onFocus,onBlur:o.onBlur})}});export{u as F};

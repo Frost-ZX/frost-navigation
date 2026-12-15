@@ -1,0 +1,1 @@
+import{c as e}from"./index-CP1bEwu3.js";const a="frost-navigation/",r={isAsideCollapsed:e(a+"nav-view/isAsideCollapsed",!1),currentCategory:e(a+"nav-view/currentCategory",""),searchType:e(a+"nav-view/searchType","all")},o={searchEngineName:e(a+"search-view/searchEngineName","必应")};export{a as K,r as a,o as s};

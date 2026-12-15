@@ -1,0 +1,1 @@
+System.register(["./index-legacy-B3s3_Kxb.js"],(function(e,t){"use strict";var u,n;return{setters:[e=>{u=e.g,n=e.C}],execute:function(){e("u",(function(e,t){return u(e,(e=>{void 0!==e&&(t.value=e)})),n((()=>void 0===e.value?t.value:e.value))}))}}}));

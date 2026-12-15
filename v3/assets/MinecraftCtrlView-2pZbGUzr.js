@@ -1,0 +1,1 @@
+import{c as s,a as e,t,u as n,o as r,aW as o}from"./index-BTsi-J8o.js";const c={class:"minecraft-ctrl-view flex-col"},i={class:"app-view-header"},d={__name:"MinecraftCtrlView",setup(l){return(p,a)=>(r(),s("div",c,[e("div",i,[e("span",null,t(n(o)),1)]),a[0]||(a[0]=e("div",{class:"app-view-content is-transparent"},null,-1))]))}};export{d as default};

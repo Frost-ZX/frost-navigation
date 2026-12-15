@@ -1,4 +1,4 @@
-window['NAV_LINK_DATE'] = '2025-02-03';
+window['NAV_LINK_DATE'] = '2026-11-30';
 
 window['NAV_LINK_LIST'] = [
   {
@@ -68,6 +68,12 @@ window['NAV_LINK_LIST'] = [
             title: '中国哲学书电子化计划',
             date: '2021-02-08',
             url: 'https://ctext.org/zhs',
+          },
+          {
+            title: '资料星球',
+            date: '2026-11-30',
+            desc: '中文学习与创作资料目录。可以按主题和关键词查找，打开条目查看说明，部分资料提供目录预览。',
+            url: 'https://resources.packscena.com/',
           },
         ],
       },
@@ -458,6 +464,12 @@ window['NAV_LINK_LIST'] = [
       {
         title: '开发',
         children: [
+          {
+            title: 'agent-qa',
+            date: '2026-11-30',
+            desc: '自然语言 Web、Android 与 iOS 测试工具，结合运行证据、memidex 持久记忆与经验证的自我改进。',
+            url: 'https://vostride.com',
+          },
           {
             title: '前端',
             children: [
@@ -1205,6 +1217,95 @@ window['NAV_LINK_LIST'] = [
     title: '工具',
     icon: 'mdi mdi-hammer-wrench',
     children: [
+      {
+        title: 'AI',
+        children: [
+          {
+            title: 'ChatGPT',
+            date: '2026-11-30',
+            desc: 'OpenAI 的对话式 AI 助手',
+            url: 'https://chatgpt.com/',
+          },
+          {
+            title: 'Claude',
+            date: '2026-11-30',
+            desc: 'Anthropic 的对话式 AI 助手',
+            url: 'https://claude.ai/',
+          },
+          {
+            title: 'Copilot',
+            date: '2026-11-30',
+            desc: '微软的 AI 助手',
+            url: 'https://copilot.microsoft.com/',
+          },
+          {
+            title: 'DeepSeek',
+            date: '2026-11-30',
+            desc: '深度求索的对话与推理模型',
+            url: 'https://chat.deepseek.com/',
+          },
+          {
+            title: 'Gemini',
+            date: '2026-11-30',
+            desc: 'Google 的多模态 AI 助手',
+            url: 'https://gemini.google.com/',
+          },
+          {
+            title: 'Grok',
+            date: '2026-11-30',
+            desc: 'xAI 的对话式 AI 助手',
+            url: 'https://grok.com/',
+          },
+          {
+            title: 'Kimi',
+            date: '2026-11-30',
+            desc: '月之暗面的 AI 助手，擅长长文本阅读',
+            url: 'https://www.kimi.com/',
+          },
+          {
+            title: 'Whizi',
+            date: '2026-11-30',
+            desc: '一个订阅使用 GPT、Claude、Gemini、Grok、DeepSeek 等 280+ 个 AI 模型，对话中可随时切换模型。',
+            url: 'https://whizi.io/',
+          },
+          {
+            title: '豆包',
+            date: '2026-11-30',
+            desc: '字节跳动的 AI 助手',
+            url: 'https://www.doubao.com/',
+          },
+          {
+            title: '腾讯元宝',
+            date: '2026-11-30',
+            desc: '腾讯的 AI 助手，支持混元与 DeepSeek 模型',
+            url: 'https://yuanbao.tencent.com/',
+          },
+          {
+            title: '通义千问',
+            date: '2026-11-30',
+            desc: '阿里巴巴的通义大模型助手',
+            url: 'https://www.tongyi.com/',
+          },
+          {
+            title: '文心一言',
+            date: '2026-11-30',
+            desc: '百度的文心大模型助手',
+            url: 'https://yiyan.baidu.com/',
+          },
+          {
+            title: '讯飞星火',
+            date: '2026-11-30',
+            desc: '科大讯飞的认知大模型助手',
+            url: 'https://xinghuo.xfyun.cn/',
+          },
+          {
+            title: '智谱清言',
+            date: '2026-11-30',
+            desc: '智谱 GLM 大模型助手',
+            url: 'https://chatglm.cn/',
+          }
+        ]
+      },
       {
         title: '编辑',
         children: [
